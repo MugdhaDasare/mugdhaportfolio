@@ -1,0 +1,1111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mugdha Dasare - Graphic Designer and Brand Identity Designer.">
+    <title>Mugdha Dasare | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* GENERAL SETTINGS */
+
+        :root {
+            --burgundy: #690019;
+            --dark-burgundy: #570013;
+            --white: #ffffff;
+            --cream: #fffefa;
+            --text: #3e101c;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 20px;
+        }
+
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            background: var(--white);
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        .section-padding {
+            padding: 65px 7%;
+        }
+
+        .section-heading {
+            color: var(--burgundy);
+            font-size: clamp(45px, 6vw, 65px);
+            font-weight: 600;
+            line-height: 1;
+        }
+
+
+        /* HERO SECTION */
+
+        .hero {
+            background: var(--burgundy);
+            padding: 0 5px;
+            height: 510px;
+            overflow: hidden;
+        }
+
+        .navbar {
+            height: 68px;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 0 3%;
+            position: relative;
+            z-index: 5;
+            background: var(--burgundy);
+        }
+
+        .nav-link {
+            color: var(--white);
+            font-size: 18px;
+            transition: opacity 0.3s ease;
+        }
+
+        .nav-link:hover {
+            opacity: 0.65;
+        }
+
+        .hero-content {
+            height: calc(100% - 68px);
+            position: relative;
+            display: flex;
+            align-items: flex-end;
+        }
+
+        .hero-stripes {
+            position: absolute;
+            inset: 0;
+            background: repeating-linear-gradient(
+                90deg,
+                var(--white) 0px,
+                var(--white) 36px,
+                var(--burgundy) 36px,
+                var(--burgundy) 76px
+            );
+        }
+
+        .hero-photo {
+            position: relative;
+            z-index: 2;
+            width: 67%;
+            max-width: 500px;
+            height: 95%;
+            object-fit: contain;
+            object-position: bottom center;
+            align-self: flex-end;
+        }
+
+        .name-label {
+            position: absolute;
+            z-index: 3;
+            top: 28%;
+            left: 53%;
+            width: 40%;
+            max-width: 245px;
+            min-height: 145px;
+            background: #fffaf0;
+            border-radius: 38% 28% 35% 30%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 15px;
+            box-shadow: 0 0 0 5px rgba(255,250,240,0.25);
+        }
+
+        .name-label h1 {
+            color: var(--burgundy);
+            font-size: clamp(28px, 4vw, 38px);
+            line-height: 1.05;
+            font-weight: 600;
+        }
+
+
+        /* STATISTICS */
+
+        .stats-section {
+            background: var(--burgundy);
+            color: var(--white);
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            text-align: center;
+            padding: 23px 4%;
+        }
+
+        .stat h2 {
+            font-size: 25px;
+            font-weight: 500;
+        }
+
+        .stat p {
+            font-size: 19px;
+        }
+
+
+        /* ABOUT SECTION */
+
+        .about-section {
+            display: grid;
+            grid-template-columns: 38% 1fr;
+            align-items: center;
+            gap: 9%;
+            min-height: 390px;
+        }
+
+       .about-image {
+    width: 100%;
+    max-width: 500px;
+    height: 500px;
+    margin: auto;
+}
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .about-content .section-heading {
+            margin-bottom: 22px;
+        }
+
+        .about-content p {
+            font-size: 19px;
+            line-height: 1.1;
+        }
+
+
+        /* SERVICES */
+
+        .services-section {
+            background: var(--burgundy);
+            color: var(--white);
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            align-items: center;
+            text-align: center;
+            padding: 25px 2%;
+        }
+
+        .service-item {
+            font-size: 19px;
+            line-height: 1.15;
+            padding: 10px;
+            transition: opacity 0.3s ease;
+        }
+
+        .service-item:hover {
+            opacity: 0.65;
+        }
+
+
+        /* BRAND INTRODUCTION */
+
+        .brand-intro-section {
+            padding-top: 75px;
+            padding-bottom: 0;
+        }
+
+        .brand-intro-box {
+            background: var(--burgundy);
+            color: var(--white);
+            max-width: 900px;
+            min-height: 250px;
+            margin: auto;
+            padding: 38px 9%;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .brand-intro-box h2 {
+            font-size: clamp(26px, 4vw, 36px);
+            line-height: 1.1;
+            font-weight: 500;
+            margin-bottom: 16px;
+        }
+
+        .script-word {
+            font-style: italic;
+        }
+
+        .brand-intro-box h3 {
+            font-size: 16px;
+            letter-spacing: 1px;
+            margin-bottom: 13px;
+        }
+
+        .brand-intro-box p {
+            font-size: 15px;
+            line-height: 1.25;
+            font-weight: 600;
+        }
+
+        .software-section {
+            margin: 60px -7% 0;
+            padding: 22px 6%;
+            background: var(--burgundy);
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            gap: 20px;
+        }
+
+        .software-icon {
+            width: 55px;
+            height: 55px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            font-size: 25px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .photoshop {
+            background: #001e36;
+            color: #31a8ff;
+        }
+
+        .illustrator {
+            background: #330d00;
+            color: #ff9a00;
+        }
+
+        .indesign {
+            background: #490b25;
+            color: #ff3366;
+        }
+
+        .figma {
+            background: #292929;
+            color: white;
+        }
+
+        .canva {
+            background: linear-gradient(135deg, #00c4cc, #7d2ae8);
+            font-size: 13px;
+            font-style: italic;
+        }
+
+
+        /* MY WORK */
+
+        .portfolio-section {
+            padding-top: 65px;
+            padding-bottom: 65px;
+        }
+
+        .portfolio-heading {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .project-card {
+            background: var(--burgundy);
+            color: var(--white);
+            padding: 12px;
+            text-align: center;
+            transition: transform 0.35s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .project-image {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            background: var(--white);
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+
+        .project-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .project-card:hover .project-image img {
+            transform: scale(1.04);
+        }
+
+        .project-card h3,
+        .project-card p {
+            font-size: 19px;
+            font-weight: 400;
+            line-height: 1.05;
+        }
+
+
+        /* CONTACT */
+
+        .contact-section {
+            background: var(--burgundy);
+            color: var(--white);
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            padding: 24px 4%;
+            text-align: center;
+        }
+
+        .contact-section h2 {
+            font-size: 18px;
+            font-weight: 500;
+        }
+
+        .contact-section a {
+            font-size: 15px;
+            font-weight: 600;
+            transition: opacity 0.3s;
+        }
+
+        .contact-section a:hover {
+            opacity: 0.7;
+        }
+
+
+        /* PROJECT SHOWCASE */
+
+        .project-detail {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 7%;
+            min-height: 440px;
+            border-bottom: 18px solid var(--burgundy);
+            scroll-margin-top: 15px;
+        }
+
+        .project-gallery {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            align-items: center;
+        }
+
+        .project-gallery img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .project-gallery .misu-main-image,
+        .project-gallery .chai-main-image {
+            grid-column: span 2;
+            width: 70%;
+            height: 165px;
+            margin: auto;
+            object-fit: contain;
+        }
+
+        .project-description h2 {
+            color: #171010;
+            font-size: 23px;
+            line-height: 1.05;
+            font-weight: 700;
+            margin-bottom: 22px;
+        }
+
+        .project-description p {
+            color: #171010;
+            font-size: 20px;
+            line-height: 1.05;
+        }
+
+        .shaahi-gallery {
+            grid-template-columns: 1fr;
+            padding: 10px 8%;
+        }
+
+        .shaahi-gallery img {
+            max-height: 310px;
+            object-fit: contain;
+        }
+
+
+        /* FOOTER */
+
+        .footer {
+            background: var(--burgundy);
+            color: var(--white);
+            text-align: center;
+            padding: 35px 5%;
+        }
+
+        .footer-name {
+            font-size: 28px;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin: 20px 0;
+        }
+
+        .footer-links a {
+            font-size: 17px;
+        }
+
+        .footer p {
+            font-size: 14px;
+        }
+
+
+        /* ANIMATIONS */
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(18px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-content,
+        .about-content,
+        .brand-intro-box {
+            animation: fadeIn 1s ease both;
+        }
+
+
+        /* TABLET RESPONSIVENESS */
+
+        @media (max-width: 768px) {
+
+            .hero {
+                height: 480px;
+            }
+
+            .navbar {
+                padding: 0 2%;
+            }
+
+            .nav-link {
+                font-size: 16px;
+            }
+
+            .hero-photo {
+                width: 55%;
+            }
+
+            .name-label {
+                left: 52%;
+                width: 43%;
+            }
+
+            .about-section {
+                gap: 5%;
+                grid-template-columns: 35% 1fr;
+            }
+
+            .about-image {
+                height: 260px;
+            }
+
+            .about-content p {
+                font-size: 17px;
+            }
+
+            .portfolio-grid {
+                gap: 14px;
+            }
+
+            .project-detail {
+                gap: 5%;
+            }
+
+            .project-description p {
+                font-size: 17px;
+            }
+
+            .project-gallery img {
+                height: 150px;
+            }
+        }
+
+
+        /* MOBILE RESPONSIVENESS */
+
+        @media (max-width: 550px) {
+
+            .section-padding {
+                padding: 45px 6%;
+            }
+
+            .hero {
+                height: 440px;
+            }
+
+            .navbar {
+                height: 58px;
+                padding: 0 5px;
+            }
+
+            .nav-link {
+                font-size: 13px;
+            }
+
+            .hero-content {
+                height: calc(100% - 58px);
+            }
+
+            .hero-photo {
+                width: 65%;
+                height: 90%;
+            }
+
+            .hero-stripes {
+                background: repeating-linear-gradient(
+                    90deg,
+                    var(--white) 0px,
+                    var(--white) 29px,
+                    var(--burgundy) 29px,
+                    var(--burgundy) 62px
+                );
+            }
+
+            .name-label {
+                left: 52%;
+                top: 26%;
+                width: 44%;
+                min-height: 105px;
+                padding: 8px;
+            }
+
+            .name-label h1 {
+                font-size: 27px;
+            }
+
+            .stats-section {
+                padding: 17px 2%;
+            }
+
+            .stat h2 {
+                font-size: 21px;
+            }
+
+            .stat p {
+                font-size: 14px;
+            }
+
+            .about-section {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 28px;
+                padding-top: 45px;
+                padding-bottom: 45px;
+            }
+
+            .about-image {
+                width: 65%;
+                max-width: 240px;
+                height: 260px;
+            }
+
+            .about-content .section-heading {
+                margin-bottom: 15px;
+            }
+
+            .about-content p {
+                font-size: 18px;
+                line-height: 1.15;
+                text-align: left;
+            }
+
+            .services-section {
+                grid-template-columns: repeat(2, 1fr);
+                row-gap: 15px;
+                padding: 20px 3%;
+            }
+
+            .service-item {
+                font-size: 17px;
+            }
+
+            .brand-intro-section {
+                padding-top: 45px;
+                padding-bottom: 0;
+            }
+
+            .brand-intro-box {
+                padding: 30px 7%;
+                min-height: 230px;
+            }
+
+            .brand-intro-box h2 {
+                font-size: 27px;
+            }
+
+            .brand-intro-box h3 {
+                font-size: 14px;
+            }
+
+            .brand-intro-box p {
+                font-size: 14px;
+            }
+
+            .software-section {
+                margin-top: 40px;
+                padding: 18px 3%;
+                gap: 10px;
+            }
+
+            .software-icon {
+                width: 43px;
+                height: 43px;
+                font-size: 20px;
+                border-radius: 9px;
+            }
+
+            .canva {
+                font-size: 11px;
+            }
+
+            .portfolio-section {
+                padding-top: 45px;
+                padding-bottom: 45px;
+            }
+
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+                max-width: 280px;
+                gap: 20px;
+            }
+
+            .project-card {
+                padding: 12px;
+            }
+
+            .project-card h3,
+            .project-card p {
+                font-size: 18px;
+            }
+
+            .contact-section {
+                flex-direction: column;
+                padding: 25px 10px;
+                gap: 12px;
+            }
+
+            .project-detail {
+                grid-template-columns: 1fr;
+                gap: 25px;
+                padding-top: 40px;
+                padding-bottom: 40px;
+                border-bottom-width: 14px;
+            }
+
+            .project-gallery {
+                width: 100%;
+            }
+
+            .project-gallery img {
+                height: 160px;
+            }
+
+            .project-gallery .misu-main-image,
+            .project-gallery .chai-main-image {
+                height: 140px;
+            }
+
+            .shaahi-gallery {
+                padding: 0 12%;
+            }
+
+            .shaahi-gallery img {
+                height: 240px;
+            }
+
+            .project-description h2 {
+                font-size: 23px;
+                margin-bottom: 15px;
+            }
+
+            .project-description p {
+                font-size: 18px;
+                line-height: 1.12;
+            }
+
+            .footer-links {
+                gap: 15px;
+            }
+        }
+
+
+        /* REDUCED MOTION */
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO SECTION -->
+
+    <header class="hero" id="home">
+
+        <nav class="navbar">
+            <a href="#about" class="nav-link">ABOUT</a>
+            <a href="#services" class="nav-link">SERVICES</a>
+            <a href="#portfolio" class="nav-link">PORTFOLIO</a>
+            <a href="#contact" class="nav-link">CONTACT</a>
+        </nav>
+
+        <div class="hero-content">
+
+            <div class="hero-stripes"></div>
+
+            <img src="hero.webp"
+                 alt="Mugdha Dasare"
+                 class="hero-photo">
+
+            <div class="name-label">
+                <h1>Mugdha<br>Dasare</h1>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- EXPERIENCE STATISTICS -->
+
+    <section class="stats-section">
+
+        <div class="stat">
+            <h2>6+</h2>
+            <p>Months Experience</p>
+        </div>
+
+        <div class="stat">
+            <h2>30+</h2>
+            <p>Brands Designed</p>
+        </div>
+
+        <div class="stat">
+            <h2>50+</h2>
+            <p>Logos Designed</p>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT ME -->
+
+    <section class="about-section section-padding" id="about">
+
+        <div class="about-image">
+            <img src="about.jpeg" alt="Mugdha">
+        </div>
+
+        <div class="about-content">
+
+            <h2 class="section-heading">about me</h2>
+
+            <p>
+                Hi! I am Mugdha, a 2nd year graphic design student
+                studying in Atlas SkillTech University. I'm a graphic
+                designer with a love for turning ideas into identities.
+                Drawn to the world of branding, typography and visual
+                storytelling, I enjoy exploring the little details that
+                make a design stand out. I believe good design goes
+                beyond looking beautiful – it creates a feeling, tells a
+                story and leaves a lasting impression. Always curious,
+                always experimenting, and always looking for new ways
+                to bring ideas to life.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES -->
+
+    <section class="services-section" id="services">
+
+        <a href="#brand-intro" class="service-item">
+            LOGO<br>DESIGN
+        </a>
+
+        <a href="#brand-intro" class="service-item">
+            BRAND<br>STRATEGY
+        </a>
+
+        <a href="#brand-intro" class="service-item">
+            SOCIAL<br>MEDIA
+        </a>
+
+        <a href="#brand-intro" class="service-item">
+            CONTENT<br>PLANNING
+        </a>
+
+    </section>
+
+
+    <!-- BRAND INTRODUCTION -->
+
+    <section class="brand-intro-section section-padding" id="brand-intro">
+
+        <div class="brand-intro-box">
+
+            <h2>
+                <span class="script-word">Are you ready</span> to build<br>
+                a bolder brand?
+            </h2>
+
+            <h3>I DESIGN. I BUILD. I ELEVATE.</h3>
+
+            <p>
+                You've got the vision. I bring it to life, with striking
+                visuals, thoughtful strategy, and timeless design.
+                From brands to experiences, we craft ideas that connect,
+                inspire and last. From the first idea to the final detail,
+                we turn possibilities into purposeful designs.
+                We build identities that stand out, experiences that
+                inspire, and brands that people remember.
+            </p>
+
+        </div>
+
+        <div class="software-section">
+            <div class="software-icon photoshop">Ps</div>
+            <div class="software-icon illustrator">Ai</div>
+            <div class="software-icon indesign">Id</div>
+            <div class="software-icon figma">F</div>
+            <div class="software-icon canva">Canva</div>
+        </div>
+
+    </section>
+
+
+    <!-- MY WORK -->
+
+    <section class="portfolio-section section-padding" id="portfolio">
+
+        <h2 class="section-heading portfolio-heading">my work</h2>
+
+        <div class="portfolio-grid">
+
+            <a href="#misu" class="project-card">
+                <div class="project-image">
+                    <img src="misu.webp" alt="MISU Matcha">
+                </div>
+                <h3>MISU</h3>
+                <p>Matcha Brand</p>
+            </a>
+
+            <a href="#shaahi" class="project-card">
+                <div class="project-image">
+                    <img src="houseofshaahi.webp" alt="House of Shaahi">
+                </div>
+                <h3>House</h3>
+                <p>of Shaahi</p>
+            </a>
+
+            <a href="#chai" class="project-card">
+                <div class="project-image">
+                    <img src="chaicrew-co.webp" alt="Chai Crew">
+                </div>
+                <h3>Chai Crew</h3>
+                <p>& Co.</p>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="contact-section" id="contact">
+
+        <h2>LET'S WORK TOGETHER!</h2>
+
+        <a href="mailto:dasaremugdha@gmail.com">
+            dasaremugdha@gmail.com
+        </a>
+
+        <a href="tel:+919359724956">
+            +91 9359724956
+        </a>
+
+    </section>
+
+
+    <!-- MISU PROJECT -->
+
+    <section class="project-detail section-padding" id="misu">
+
+        <div class="project-gallery misu-gallery">
+            <img src="misu.webp"
+                 alt="MISU branding"
+                 class="misu-main-image">
+        </div>
+
+        <div class="project-description">
+
+            <h2>Misu – Matcha Brand Identity & Branding</h2>
+
+            <p>
+                A branding project for a matcha brand, designed to capture
+                the simplicity, freshness and calming essence of matcha
+                culture. The visual identity brings together earthy green
+                tones, elegant typography and minimal illustrations inspired
+                by traditional matcha preparation. The overall design
+                balances a modern aesthetic with subtle traditional
+                influences, creating a refreshing, distinctive and cohesive
+                brand identity.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- HOUSE OF SHAAHI PROJECT -->
+
+    <section class="project-detail section-padding shaahi-section" id="shaahi">
+
+        <div class="project-gallery shaahi-gallery">
+            <img src="houseofshaahi.webp"
+                 alt="House of Shaahi branding">
+        </div>
+
+        <div class="project-description">
+
+            <h2>House of Shaahi – Luxury Wedding & Event Branding</h2>
+
+            <p>
+                A branding project for a luxury wedding and event management
+                company, envisioned to reflect royalty, elegance and
+                grandeur. The visual identity brings together bespoke
+                typography, a rich plum and gold colour palette, and
+                intricate detailing to create a distinctive and
+                sophisticated brand presence. The royal-inspired leopard
+                motif adds a touch of character and uniqueness, while the
+                overall design balances traditional opulence with a
+                contemporary aesthetic. Every element was thoughtfully
+                designed to capture the essence of luxury celebrations
+                and create a timeless, memorable identity.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CHAI CREW PROJECT -->
+
+    <section class="project-detail section-padding chai-section" id="chai">
+
+        <div class="project-gallery chai-gallery">
+            <img src="chaicrew-co.webp"
+                 alt="Chai Crew &amp; Co. branding"
+                 class="chai-main-image">
+        </div>
+
+        <div class="project-description">
+
+            <h2>Chai Crew & Co. – Tea Brand Identity & Branding</h2>
+
+            <p>
+                A branding project for a tea brand, designed to capture
+                the warmth, familiarity and charm of India's chai culture.
+                The visual identity combines playful typography, a vibrant
+                earthy colour palette and a quirky illustrated chaiwala
+                mascot to create a fun and approachable brand personality.
+                The overall design blends traditional chai nostalgia with
+                a contemporary aesthetic, giving the brand a distinctive,
+                lively and memorable identity.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <a href="#home" class="footer-name">Mugdha Dasare</a>
+
+        <div class="footer-links">
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <p>© 2026 Mugdha Dasare. All rights reserved.</p>
+
+    </footer>
+
+
+
+</body>
+</html>
